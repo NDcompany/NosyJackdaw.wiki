@@ -1,0 +1,1 @@
+NosyJackdaw is free and open source under AGPL-3.0, made by [N&D Co.](https://ndcompany.in). [Repository](https://github.com/NDcompany/NosyJackdaw) · [Releases](https://github.com/NDcompany/NosyJackdaw/releases) · [Report a problem](https://github.com/NDcompany/NosyJackdaw/issues)
