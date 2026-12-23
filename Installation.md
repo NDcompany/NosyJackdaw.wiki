@@ -23,6 +23,14 @@ These links always point at the newest version:
 
 Each release also has `SHA256SUMS.txt`. Check your download against it before you run it.
 
+From 0.1.1 on, GitHub also records that each file was built from our source code. With the [GitHub CLI](https://cli.github.com) you can check that:
+
+```sh
+gh attestation verify nosyjackdaw-x86_64-unknown-linux-gnu.tar.gz --repo NDcompany/NosyJackdaw
+```
+
+If you used 0.1.0, update: its first query downloads a DuckDB extension (48 MB) and fails without an internet connection. 0.1.1 has it built in.
+
 ### Windows
 
 1. Unzip the file into a folder of its own, such as `C:\Tools\NosyJackdaw`.
@@ -53,7 +61,7 @@ cd nosyjackdaw-x86_64-unknown-linux-gnu
 ./nosyjackdaw --version
 ```
 
-Put `nosyjackdaw` somewhere on your `PATH`, for example `~/.local/bin`. The Linux build was made on Ubuntu and needs a recent glibc.
+Put `nosyjackdaw` somewhere on your `PATH`, for example `~/.local/bin`. The Linux build is made on Ubuntu 22.04, so it needs glibc 2.35 or newer.
 
 ## Build from source
 

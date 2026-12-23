@@ -6,7 +6,7 @@ NosyJackdaw is a free, open-source (AGPL-3.0) engine for studying thousands of w
 
 It is built by [N&D Co.](https://ndcompany.in) and uses [ShoutingToad](https://github.com/NDcompany/ShoutingToad), our open-source SEO spider, as its crawler.
 
-**Version 0.1.0, early development.** The job format and the command line may still change before 1.0.
+**Early development.** See the [latest release](https://github.com/NDcompany/NosyJackdaw/releases/latest) and the [changelog](https://github.com/NDcompany/NosyJackdaw/blob/main/CHANGELOG.md). The job format and the command line may still change before 1.0.
 
 ## Start here
 
