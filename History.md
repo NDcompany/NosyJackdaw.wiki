@@ -17,7 +17,7 @@ nosyjackdaw history run JOB.toml --data-dir data --from-year 2018 --to-year 2025
 
 The job must list `history` in its `stages`. `job run` does not run this stage, because it needs the years; run it on its own.
 
-Like [Crawl](Crawl), it uses [ShoutingToad](https://github.com/NDcompany/ShoutingToad): set `SHOUTING_TOAD_BIN` or put `shouting-toad` on your `PATH`.
+Like [Crawl](Crawl), it uses [ShoutingToad](https://github.com/NDcompany/ShoutingToad): set `SHOUTING_TOAD_BIN` or put `shouting-toad` on your `PATH`. Use version 1.3.0 or newer; older versions can fail on some sites or read far more of the archive's index than needed.
 
 ## What it does
 
